@@ -9,6 +9,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/site.css">
+<meta name="robots" content="noindex">
+<script>try{if(localStorage.getItem("unlock:ai-testing-automation")!=="1")document.documentElement.classList.add("locked")}catch(e){document.documentElement.classList.add("locked")}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -23,6 +25,18 @@
   </div>
 </header>
 <main id="main">
+  <section class="wrap gate" aria-labelledby="gate-title">
+    <h1 id="gate-title">AI Testing Automation</h1>
+    <p>This project is private. Enter the access code to view it.</p>
+    <form id="gate" data-key="unlock:ai-testing-automation" data-hash="d7697570462f7562b83e81258de0f1e41832e98072e44c36ec8efec46786e24e" novalidate>
+      <label for="gate-code">Access code</label>
+      <div class="gate-row">
+        <input id="gate-code" type="password" inputmode="numeric" autocomplete="off" required aria-describedby="gate-err">
+        <button type="submit">View project</button>
+      </div>
+      <p class="gate-err" id="gate-err" role="alert"></p>
+    </form>
+  </section>
   <article class="wrap">
     <header class="project-head">
       <h1>AI Testing Automation</h1>
@@ -30,7 +44,7 @@
     </header>
     <div class="carousel" tabindex="0" aria-roledescription="carousel" aria-label="AI Testing Automation screens">
       <div class="track">
-        <figure><img src="../images/projects/ai-testing-automation-1.png" alt="AI Testing Automation screen 1"></figure>
+        <figure><img src="../images/projects/ai-testing-automation-1.png" alt="AI Testing Automation screen 1" loading="lazy"></figure>
         <figure><img src="../images/projects/ai-testing-automation-2.png" alt="Primary product autocomplete" loading="lazy"></figure>
         <figure><img src="../images/projects/ai-testing-automation-3.png" alt="Long description and steps to reproduce" loading="lazy"></figure>
         <figure><img src="../images/projects/ai-testing-automation-4.png" alt="Customer impact and log attachments" loading="lazy"></figure>

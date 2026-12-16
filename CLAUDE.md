@@ -22,5 +22,7 @@ Header and footer markup is repeated in every page: change it in all eight files
 
 ## Things to keep in mind
 
+- `projects/ai-testing-automation.html` is behind a soft code lock: an inline `<head>` script adds `.locked` unless `localStorage` holds the page's `data-key`, and `js/site.js` compares the SHA-256 of the entered code with the form's `data-hash`. To change the code, put the new code's SHA-256 in `data-hash` (`printf 1234 | shasum -a 256`). To lock another page, copy its `<head>` script, `.gate` section and `noindex` meta with a new key. It is not real security: the images and repo stay public.
+
 - All links are relative, so the site works from a GitHub Pages project URL or any static host.
 - Never put an email address in the pages, source or commit messages. Commits use the GitHub noreply address.
