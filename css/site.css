@@ -103,6 +103,7 @@ h1, h2, h3, h4 { font-weight: 500; line-height: 1.25; margin: 0; }
 .details { max-width: 900px; margin: 0 0 96px; padding-left: 1.2em; }
 .details li { margin-bottom: 18px; }
 .details strong { font-weight: 600; }
+.details a { text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
 
 .pager { display: flex; justify-content: space-between; gap: 24px; border-top: 1px solid var(--line); padding: 40px 0 96px; }
 .pager a { text-decoration: none; max-width: 45%; }
