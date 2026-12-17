@@ -66,6 +66,9 @@ h1, h2, h3, h4 { font-weight: 500; line-height: 1.25; margin: 0; }
 .about-intro { text-align: center; padding-top: 120px; padding-bottom: 80px; }
 .about-intro h1 { font-size: clamp(34px, 4vw, 52px); margin-bottom: 36px; }
 .about-intro p { font-style: italic; max-width: 34em; margin: 0 auto; text-align: left; font-size: 18px; line-height: 1.75; }
+.about-intro .social { display: inline-block; margin-top: 32px; transition: opacity .2s; }
+.about-intro .social:hover { opacity: .75; }
+.about-intro .social img { display: block; width: 40px; height: 40px; }
 .logos {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
