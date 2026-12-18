@@ -1,4 +1,4 @@
-# Andy's Work
+# Andy Huang
 
 Portfolio site for Andy, a product manager working on AI and blockchain products. A plain HTML/CSS rebuild of the former Squarespace site, with all images stored in this repo.
 

@@ -1,4 +1,4 @@
-// Andy's Work: mobile menu and image carousels.
+// Andy Huang: mobile menu and image carousels.
 (function () {
   // ----- Mobile menu -----
   var btn = document.querySelector('.menu-btn');
